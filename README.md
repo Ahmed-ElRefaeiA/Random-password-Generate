@@ -22,7 +22,7 @@ A clean, lightweight web app that generates strong random passwords in one click
  
 ## 📸 Screenshot
  
-> Add a screenshot of the app here:
+> screenshot for app:
 >
 > <img width="1897" height="946" alt="image" src="https://github.com/user-attachments/assets/cb417219-4e38-4830-a535-74f94fb5a610" />
 `
