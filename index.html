@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random password Generate</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+
+
+    
+    <!-- Main Password Card -->
+<div class="password-Container">
+  <h2>Random password Generate</h2>
+  <div class="input-Container">
+    <input type="text" id="input" class="input" placeholder="Generate Password" readonly>
+    <button class="copy-btn" id="copyBtn" data-tooltip="Copy">
+      <i class="fa-regular fa-copy"></i>
+    </button>
+  </div>
+  <button class="btn">Generate</button>
+</div>
+
+<!-- Saved Passwords History Table -->
+<div class="history-container">
+  <h3>Recent Passwords</h3>
+  <table id="passwordTable">
+    <thead>
+      <tr>
+        <th>Email / Website</th>
+        <th>Password</th>
+        <th>Action</th>
+        <th>Delete</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody">
+    </tbody>
+  </table>
+</div>
+
+<!-- Alert Box -->
+<div class="Alert_Container" id="alertBox">
+  Password Copied🫣
+</div>
+
+
+    
+    <script src="./home.js"></script>
+  </body>
+</html>
+
+
+
+
+
+
+
+
